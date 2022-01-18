@@ -1,3 +1,7 @@
+# Bedrock/Realms
+
+Unfortunately this map/datapack is not compatible with bedrock/realms worlds :(
+
 # Paper/Spigot/Bukkit
 
 To install the Pickle Gulch map & Datapack onto your Paper Minecraft server:
